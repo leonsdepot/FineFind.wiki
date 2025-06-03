@@ -1,4 +1,4 @@
-## Chrome Incompatibility
+# Chrome Incompatibility
 
 **In short**: Google Chrome/Chromium is currently incompatible with the method FineFind uses to determine the position of a search result.
 
@@ -8,7 +8,7 @@ This is where the issue arises. Mozilla Firefox treats Find in Page (CTRL+F) res
 As a result, calling `window.getSelection().getRangeAt(0)` in Chrome/Chromium throws an `Uncaught IndexSizeError: Failed to execute 'getRangeAt' on 'Selection': 0 is not a valid index` error.
 Due to this behavior, there is currently no way to determine the exact position of a search result in Chrome/Chromium. Consequently, FineFind is unable to display the in-page indicator for search results in these browsers.
 
-## Textarea and Input Limitations
+# Textarea and Input Limitations
 
 **In short**: FineFind does not work inside `<textarea>` or `<input>` elements in most cases, due to how their content is handled by browsers.
 
