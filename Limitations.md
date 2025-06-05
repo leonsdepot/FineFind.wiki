@@ -1,3 +1,7 @@
+## Browser Restrictions
+
+This extension does not work on [certain websites](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Content_scripts#restricted_domains) like _addons.mozilla.org_, _accounts.firefox.com_, or _support.mozilla.org_ due to browser restrictions.
+
 ## Chrome Incompatibility
 
 **In short**: Google Chrome/Chromium is currently incompatible with the method FineFind uses to determine the position of a search result.
