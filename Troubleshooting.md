@@ -11,7 +11,7 @@ In this case, it's likely due to a **challenging webpage** and **not a bug**. Th
 ### Scenario 2: You start searching for a word and you **do not** see the green highlighter ring, but you **do** see the normal green text selection.  
 This is very likely a **bug**.  
 However, please ensure that the result is **not inside a textbox or input field**, as **FineFind cannot work** with results inside these elements. (See the "Limitations" section for more details.)  
-If the result is not inside one of these elements, please open a new issue on GitHub!
+If the result is not inside one of these elements, please [open a new issue on GitHub](https://github.com/leonsdepot/FineFind/issues)!
 
 ### Scenario 3: Neither the green text selection nor the green highlighter ring appears.  
 In this case, it’s almost certainly **not related to FineFind**, but caused by **broken or highly unconventional website code**.
