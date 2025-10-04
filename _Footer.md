@@ -1,1 +1,1 @@
-Contact: 🌐 [Website](https://leonsdepot.de/) | 🐘 [Mastodon](https://mastodon.social/@leonsdepot) | ▶ [YouTube](https://www.youtube.com/@LeonsDepot) | 🌪️ [Nexus Mods](https://next.nexusmods.com/profile/Molenfeuer)
+<p style="padding: 0.8rem 1rem; font-size: 1.2rem;">Contact: 🌐 [Website](https://leonsdepot.de/) | 🐘 [Mastodon](https://mastodon.social/@leonsdepot) | ▶ [YouTube](https://www.youtube.com/@LeonsDepot) | 🌪️ [Nexus Mods](https://next.nexusmods.com/profile/Molenfeuer)</p>
