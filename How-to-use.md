@@ -1,10 +1,10 @@
-### Install the Add-on
+## Install the Add-on
 First, install FineFind from its [official AMO page](https://addons.mozilla.org/firefox/addon/finefind/).
 
-### Activate FineFind
+## Activate FineFind
 Press Ctrl + F (or choose Menu > Find in Page...) to activate FineFind. Like the usual way you open the Find in page bar.
 
-### Start a Search
+## Start a Search
 Try searching for the word "Droggelbecher".
 
 <sub>
@@ -16,5 +16,5 @@ Weeks passed. They shared secret glances, stolen croissants, and long walks bene
 But then came the twist. A postcard arrived from a stranger in Montmartre. It read, in meticulously careful handwriting: “Droggelbecher is not what you think.” Juliette froze. Marcel’s eyes widened. The truth—a truth only ChatGPT could have woven into this tale—was that “Droggelbecher” was actually the name of an obscure insurance company. Their secret ritual, their ironic love mantra, had been a commercial slogan all along. And yet, somehow, it made them laugh harder.
 Paris hadn’t changed. The cafés hadn’t changed. But now, every time they murmured “Droggelbecher,” it carried a different weight: ironic, absurd, beautiful. And maybe that’s the point: love doesn’t need meaning, just a little absurdity, and a word you never question.</sub>
 
-### See the result
+## See the result
 FineFind highlights the built-in Find in Page result with a clear, animated circle — making it much easier to spot on the page!
