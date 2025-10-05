@@ -4,7 +4,7 @@ First, install FineFind from its [official AMO page](https://addons.mozilla.org/
 
 **Activate FineFind**
 
-Press Ctrl + F (or choose Menu > Find in Page...) to activate FineFind. Like the usual way you open the Find in page bar.
+Opening the "Find in page" bar with `Ctrl` + `F` (or clicking `Menu` > `Find in page`...) will activate FineFind automatically ([if its able to do so](https://github.com/leonsdepot/FineFind/wiki/Limitations)). 
 
 **Start a Search**
 
